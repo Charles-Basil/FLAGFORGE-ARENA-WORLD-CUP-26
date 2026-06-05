@@ -1,0 +1,306 @@
+.flaghub-hidden-canvas {
+  display: none;
+}
+
+.flaghub-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.flaghub-title {
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.flaghub-subtitle {
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 0.9rem;
+}
+
+.flaghub-filter-bar {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid var(--border-light);
+}
+
+.flaghub-search-box {
+  position: relative;
+  width: 100%;
+}
+
+.flaghub-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+}
+
+.flaghub-search-input {
+  padding-left: 40px;
+}
+
+.flaghub-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.flaghub-filter-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  min-width: 100px;
+}
+
+.flaghub-confed-tags,
+.flaghub-group-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.flaghub-group-tags {
+  gap: 4px;
+}
+
+.flaghub-filter-tag,
+.flaghub-group-tag {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-light);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 600;
+}
+
+.flaghub-filter-tag {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+}
+
+.flaghub-group-tag {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+}
+
+.flaghub-filter-tag.active {
+  background: var(--theme-primary);
+  border-color: var(--theme-primary);
+  color: var(--text-dark);
+}
+
+.flaghub-group-tag.active {
+  background: var(--theme-secondary);
+  border-color: var(--theme-secondary);
+  color: var(--text-dark);
+}
+
+.flaghub-grid-margin-top {
+  margin-top: 32px;
+}
+
+.flaghub-card {
+  padding: 12px;
+  cursor: pointer;
+}
+
+.flaghub-flag-container {
+  height: 130px;
+  width: 100%;
+  background-color: #0a0a14;
+}
+
+.flaghub-card-body {
+  margin-top: 12px;
+}
+
+.flaghub-card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flaghub-country-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.flaghub-card-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.flaghub-download-link {
+  color: var(--theme-primary);
+  font-weight: 700;
+}
+
+.flaghub-empty-state {
+  text-align: center;
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.flaghub-help-icon {
+  color: var(--text-muted);
+}
+
+.flaghub-empty-title {
+  margin-top: 16px;
+}
+
+.flaghub-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.flaghub-modal-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.flaghub-close-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.6rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.flaghub-modal-flag-wrapper {
+  width: 100%;
+  height: 140px;
+  background-color: #0a0a14;
+}
+
+.flaghub-palette-row {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flaghub-palette-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.flaghub-palette-colors {
+  display: flex;
+  gap: 6px;
+}
+
+.flaghub-color-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.flaghub-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.flaghub-meta-title {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.flaghub-meta-val {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.flaghub-badge-caption {
+  display: block;
+  width: fit-content;
+  margin-top: 4px;
+}
+
+.flaghub-funfact-box {
+  background-color: rgba(255, 255, 255, 0.03);
+  border-left: 2px solid var(--theme-primary);
+  padding: 8px 12px;
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 12px;
+}
+
+.flaghub-funfact-text {
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.flaghub-download-section {
+  margin-bottom: 16px;
+}
+
+.flaghub-download-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.flaghub-download-btn {
+  width: 100%;
+  justify-content: flex-start;
+  padding: 8px 12px;
+}
+
+.flaghub-download-btn-text {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+  flex: 1;
+}
+
+.flaghub-btn-sub {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.flaghub-theme-apply-box {
+  border-top: 1px solid var(--border-light);
+  padding-top: 12px;
+}
+
+.flaghub-theme-button {
+  width: 100%;
+  justify-content: center;
+  font-size: 0.8rem;
+}
+
+.flaghub-grid-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
